@@ -1,0 +1,8 @@
+Video URL:
+https://ongoinf3.github.io/player/?list=https://raw.githubusercontent.com/ongoinf3/895cf5d7c990733a/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://ongoinf3.github.io/player/?list=https://raw.githubusercontent.com/ongoinf3/895cf5d7c990733a/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/0c8ab0e3e1fd208d834686123bb6f154.ass
